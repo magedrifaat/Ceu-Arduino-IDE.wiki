@@ -1,4 +1,3 @@
-# Adding Custom Project Type
 A new feature in the IDE is the ability to add a new language or project type to the IDE completely through preferences, with further ability to add syntax features through plugins.
 A great demonstration for this feature is how the language Céu itself was added to the IDE.
 ## Defining the project attributes
