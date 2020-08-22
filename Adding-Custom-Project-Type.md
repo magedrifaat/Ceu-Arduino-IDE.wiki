@@ -46,3 +46,7 @@ Finally, if you want to add syntax highlighting for your language, you need to s
 python-keywords: py_keywords.txt
 ```
 For information on how to make such keywords file for your language see: TODO
+And that's it! You have added support for python in the IDE and you can now choose this project type the next time you use the IDE and write scripts that will run through your shell scripts in the IDE console, with syntax highlighting and everything!
+
+## Advanced Syntax Features
+You will notice that Céu has more syntax features in the IDE than simple syntax highlighting. It has features like Auto-indentation, Auto-Formatting and code folding. To implement such features for your new language you will need to write plugins for this purpose. Check the Céu plugins that come with the IDE for how to implement these features. You should be able to get it working with minor modifications to these plugins (namely the regex that determines the start of a block and the end of a block and so on).
