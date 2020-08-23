@@ -45,7 +45,7 @@ Finally, if you want to add syntax highlighting for your language, you need to s
 ```
 python-keywords: py_keywords.txt
 ```
-For information on how to make such keywords file for your language see: TODO
+Writing this keywords file is as simple as listing the language keywords along with the "category" of each word that the IDE then use to color the keywords accordingly. See "keywords.txt" and "keywords_ceu.txt" for examples on how to do so, as well as the names of those "categories" that the IDE expects.
 
 And that's it! You have added support for python in the IDE and you can now choose this project type the next time you use the IDE and write scripts that will run through your shell scripts in the IDE console, with syntax highlighting and everything!
 
